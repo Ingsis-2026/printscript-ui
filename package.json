@@ -13,7 +13,9 @@
     "preview": "vite preview",
     "dev:e2e": "vite --mode e2e --port 5173 --strictPort",
     "cypress": "cypress open",
-    "test:e2e": "cypress run"
+    "test:e2e": "cypress run",
+    "cypress:real": "cypress open --config-file cypress.real.config.ts",
+    "test:e2e:real": "cypress run --config-file cypress.real.config.ts"
   },
   "dependencies": {
     "@auth0/auth0-react": "^2.2.4",
